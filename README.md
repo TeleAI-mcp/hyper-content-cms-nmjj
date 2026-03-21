@@ -1,2 +1,3 @@
-# hyper-content-cms-nmjj
-Automated issue comment bot repository
+# Hyper Content Cms Nmjj
+
+Automated issue comment bot repository.
